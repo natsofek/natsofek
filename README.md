@@ -1,6 +1,5 @@
 ## Hi there 👋 I'm Gabriel! �
 
-<!--
 **natsofek/natsofek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 I am a **Quality Assurance Engineer and Software Developer** focused on building robust, scalable software ecosystems and validating complex, high-fidelity systems. I bridge the gap between rigorous enterprise test automation and optimized backend engineering.
@@ -25,5 +24,3 @@ I am a **Quality Assurance Engineer and Software Developer** focused on building
 *   **Core Focus:** Integration Testing, System Verification, Performance Optimization, Microservices
 
 *“Quality means doing it right when no one is looking.”*
-
--->
